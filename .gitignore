@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET build outputs
+**/bin/
+**/obj/
+**/TestResults/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+
+# NuGet packages (if restored into the repository)
+**/packages/
+
+# Generated / temporary files
+*.cache
+*.log
+*.pdb
+*.mdb
+*.tmp
+
+# Visual Studio template/cache artifacts that are not project source
+**/TemplateEngineHost/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
