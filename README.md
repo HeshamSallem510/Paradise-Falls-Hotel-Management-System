@@ -59,8 +59,6 @@ The application code, database design, T-SQL scripts, and project implementation
 
 ### Database Design
 
-### Database Design
-
 |              **Initial ERD**               |                 **Final Relational Database Schema**                  |
 | :----------------------------------------: | :-------------------------------------------------------------------: |
 | ![Initial ERD](Screenshots/InitialERD.png) | ![Final Relational Database Schema](Screenshots/RelationalSchema.png) |
