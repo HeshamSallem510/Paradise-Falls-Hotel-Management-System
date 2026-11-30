@@ -59,10 +59,11 @@ The application code, database design, T-SQL scripts, and project implementation
 
 ### Database Design
 
-<p align="center">
-  <img src="Screenshots/InitialERD.png" width="49%" alt="Initial entity relationship diagram" />
-  <img src="Screenshots/RelationalSchema.png" width="49%" alt="Final relational database schema" />
-</p>
+### Database Design
+
+|              **Initial ERD**               |                 **Final Relational Database Schema**                  |
+| :----------------------------------------: | :-------------------------------------------------------------------: |
+| ![Initial ERD](Screenshots/InitialERD.png) | ![Final Relational Database Schema](Screenshots/RelationalSchema.png) |
 
 The `Database/Database Design` directory also includes the editable Draw.io diagrams and the exported relational schema PDF.
 
